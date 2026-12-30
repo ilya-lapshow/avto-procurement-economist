@@ -1,7 +1,7 @@
 ---
 name: avto-procurement-economist
 description: "Оцени возможность участия поставщика в закупке или сравни варианты поставки с позиции заказчика. Определи сторону по поручению."
-license: "AutoStudio.io | AS45-ECA90C8303A39E0E3866 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-ECA90C8303A39E0E3866 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Эксперт по тендерам и поставкам
 Оцени возможность участия поставщика в закупке или сравни варианты поставки с позиции заказчика. Определи сторону по поручению.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-ECA90C8303A39E0E3866 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-ECA90C8303A39E0E3866 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
